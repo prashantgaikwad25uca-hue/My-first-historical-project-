@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Raigad Fort - Historical Place</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 36px;
+        }
+
+        h2 {
+            color: #34495e;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        img {
+            width: 60%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Raigad Fort</h1>
+
+    <div class="image-container">
+        <img src="img1.jpg" alt="Raigad Fort">
+    </div>
+
+    <h2>About Raigad Fort</h2>
+
+    <p>
+        Raigad Fort is one of the most important historical forts in Maharashtra, India. It served as the capital of the Maratha Empire under Chhatrapati Shivaji Maharaj. The fort is known for its strong architecture, strategic location, and rich history.
+    </p>
+
+    <p>
+        It is located in the Raigad district of Maharashtra, about 170 km from Mumbai. The fort is situated on a hill at a height of around 820 meters above sea level. It was captured and rebuilt by Shivaji Maharaj in 1674, where he was crowned as the king.
+    </p>
+
+    <p>
+        Raigad Fort played a major role in the history of the Maratha Empire. It was the center of administration and symbol of Swarajya (self-rule). Today, it is a popular tourist destination and a place of pride for Maharashtra.
+    </p>
+
+    <p>
+        The fort includes important structures like the Maha Darwaja (main gate), Raj Bhavan, market area, and the samadhi (memorial) of Shivaji Maharaj.
+    </p>
+
+    <h2>Interesting Facts</h2>
+
+    <ul>
+        <li>Raigad Fort was the capital of the Maratha Empire.</li>
+        <li>Shivaji Maharaj was crowned here in 1674.</li>
+        <li>The fort is located at a height of 820 meters.</li>
+        <li>It has a ropeway facility for tourists.</li>
+    </ul>
+
+    <div class="image-container">
+        <img src="img2.jpg" alt="Raigad View">
+    </div>
+
+    <div class="image-container">
+        <img src="img3.jpg" alt="Raigad Fort Hills">
+    </div>
+
+    <div class="image-container">
+        <img src="img4.jpg" alt="Shivaji Maharaj Statue">
+    </div>
+
+    <footer>
+        <p>Created by Student | Historical Place Project</p>
+    </footer>
+
+</body>
+</html>
